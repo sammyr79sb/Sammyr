@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Software Tuning Profesional</title>
+</head>
+<body>
+    <h1>Software Tuning Auto - Comenzi WhatsApp</h1>
+    <p>Pentru ateliere autorizate RAR</p>
+    
+    <button onclick="comanda('DaVinci Deluxe')">Comand� DaVinci Deluxe</button>
+    <button onclick="comanda('ECM Titanium')">Comand� ECM Titanium</button>
+    <button onclick="comanda('PACK DPF OFF')">Comand� PACK DPF OFF</button>
+
+    <script>
+        function comanda(produs) {
+            const telefon = '07XXXXXXXX'; // MODIFIC� AICI
+            const mesaj = `Bun�! Vreau ${produs}. Atelier RAR.`;
+            window.open(`https://wa.me/4${telefon}?text=${mesaj}`);
+        }
+    </script>
+</body>
+</html>
